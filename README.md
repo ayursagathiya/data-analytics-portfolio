@@ -57,9 +57,8 @@ My aim is to learn how to use AI responsibly while strengthening my own analytic
 
 ## 📬 Connect With Me
 
-- **GitHub:** [Your GitHub Profile]
-- **LinkedIn:** [Your LinkedIn Profile]
-- **Portfolio:** [Your Portfolio Website]
+- **GitHub:** https://github.com/ayursagathiya/data-analytics-portfolio
+- **LinkedIn:** https://www.linkedin.com/in/ayur-sagathiya-08766b353/
 
 ---
 
